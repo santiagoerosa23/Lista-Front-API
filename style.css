@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 24px;
+  color: #432a20;
+}
+
+.comida-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 180px);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.comida-container div {
+  background-color: #f2dfcb;
+  height: 180px;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.comida-container img {
+  width: 100%;
+  height: 95px;
+  object-fit: contain;
+}
+
+.comida-container p {
+  margin: 6px 0;
+}
